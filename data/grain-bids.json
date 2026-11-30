@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:00:01.036Z",
-  "sourceUpdated": "11/30/26 03:49 AM",
+  "generatedAt": "2026-11-30T10:10:00.877Z",
+  "sourceUpdated": "11/30/26 03:59 AM",
   "locations": [
     {
       "id": "adams",
@@ -15,7 +15,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -119,7 +119,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.52,
               "cash": 4.38
             }
@@ -143,7 +143,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -153,7 +153,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -163,7 +163,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -173,7 +173,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -183,7 +183,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -193,7 +193,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -203,7 +203,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -233,14 +233,14 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.98,
           "basis": -0.74,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
@@ -248,7 +248,7 @@
         {
           "name": "HRW Wheat",
           "color": "wheat",
-          "price": "$5.55",
+          "price": "$5.54",
           "source": "Frontier",
           "bids": [
             {
@@ -257,9 +257,9 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -267,9 +267,9 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -282,15 +282,15 @@
               "cash": 5.79
             }
           ],
-          "cash": 5.55,
+          "cash": 5.54,
           "basis": -0.95,
-          "futuresChange": 0.1375,
+          "futuresChange": 0.1275,
           "basisMonth": "Mar 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "adm-columbus",
@@ -305,7 +305,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -409,7 +409,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.2,
               "cash": 4.7
             }
@@ -422,7 +422,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "adm-fremont",
@@ -437,7 +437,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Soybeans",
@@ -451,7 +451,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.57
             },
@@ -461,7 +461,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.1,
               "cash": 12.62
             },
@@ -471,7 +471,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.1,
               "cash": 12.62
             },
@@ -481,7 +481,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.05,
               "cash": 12.68
             },
@@ -491,7 +491,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.05,
               "cash": 12.68
             },
@@ -501,7 +501,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": null,
               "cash": 12.77
             },
@@ -511,7 +511,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": null,
               "cash": 12.77
             },
@@ -541,20 +541,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.3,
               "cash": 11.78
             }
           ],
           "cash": 12.57,
           "basis": -0.15,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "adm-lincoln",
@@ -569,7 +569,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Soybeans",
@@ -583,7 +583,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.57
             },
@@ -593,7 +593,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.08,
               "cash": 12.64
             },
@@ -603,7 +603,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.08,
               "cash": 12.64
             },
@@ -613,7 +613,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.58
             },
@@ -623,7 +623,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.58
             },
@@ -633,7 +633,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.15,
               "cash": 12.62
             },
@@ -643,7 +643,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.15,
               "cash": 12.62
             },
@@ -673,20 +673,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.3,
               "cash": 11.78
             }
           ],
           "cash": 12.57,
           "basis": -0.15,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "agp-david-city",
@@ -701,7 +701,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Soybeans",
@@ -715,7 +715,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.25,
               "cash": 12.47
             },
@@ -725,7 +725,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.52
             },
@@ -735,7 +735,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.52
             },
@@ -745,7 +745,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.25,
               "cash": 12.48
             },
@@ -755,7 +755,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.25,
               "cash": 12.48
             },
@@ -765,7 +765,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.3,
               "cash": 12.47
             },
@@ -775,7 +775,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.3,
               "cash": 12.47
             },
@@ -805,20 +805,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.5,
               "cash": 11.58
             }
           ],
           "cash": 12.47,
           "basis": -0.25,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "avoca",
@@ -833,7 +833,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -937,7 +937,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -961,7 +961,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -971,7 +971,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -981,7 +981,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -991,7 +991,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.05
             },
@@ -1001,7 +1001,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -1011,7 +1011,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.68,
               "cash": 12.09
             },
@@ -1021,7 +1021,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -1051,20 +1051,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.9,
               "cash": 11.18
             }
           ],
           "cash": 11.98,
           "basis": -0.74,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "belgrade",
@@ -1079,7 +1079,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -1183,7 +1183,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -1207,7 +1207,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.72,
               "cash": 12
             },
@@ -1217,7 +1217,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -1227,7 +1227,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.09
             },
@@ -1237,7 +1237,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.65,
               "cash": 12.08
             },
@@ -1247,7 +1247,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.12
             },
@@ -1257,7 +1257,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.65,
               "cash": 12.12
             },
@@ -1267,7 +1267,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.6,
               "cash": 12.17
             },
@@ -1297,20 +1297,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.87,
               "cash": 11.21
             }
           ],
           "cash": 12,
           "basis": -0.72,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "bellwood",
@@ -1325,7 +1325,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -1429,7 +1429,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.47,
               "cash": 4.43
             }
@@ -1453,7 +1453,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -1463,7 +1463,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -1473,7 +1473,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.13
             },
@@ -1483,7 +1483,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.12
             },
@@ -1493,7 +1493,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.57,
               "cash": 12.16
             },
@@ -1503,7 +1503,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -1513,7 +1513,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.56,
               "cash": 12.21
             },
@@ -1543,20 +1543,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.83,
               "cash": 11.25
             }
           ],
           "cash": 12.04,
           "basis": -0.68,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "bennet",
@@ -1571,7 +1571,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -1675,7 +1675,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -1699,7 +1699,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.73,
               "cash": 11.99
             },
@@ -1709,7 +1709,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -1719,7 +1719,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -1729,7 +1729,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -1739,7 +1739,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -1749,7 +1749,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -1759,7 +1759,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -1789,20 +1789,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.99,
           "basis": -0.73,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "brainard",
@@ -1817,7 +1817,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -1921,7 +1921,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.47,
               "cash": 4.43
             }
@@ -1945,7 +1945,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -1955,7 +1955,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.67,
               "cash": 12.05
             },
@@ -1965,7 +1965,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.12
             },
@@ -1975,7 +1975,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -1985,7 +1985,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -1995,7 +1995,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.62,
               "cash": 12.15
             },
@@ -2005,7 +2005,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.57,
               "cash": 12.2
             },
@@ -2035,20 +2035,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.84,
               "cash": 11.24
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "bruno",
@@ -2063,7 +2063,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -2167,7 +2167,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.58,
               "cash": 4.32
             }
@@ -2191,7 +2191,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -2201,7 +2201,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -2211,7 +2211,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -2221,7 +2221,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -2231,7 +2231,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -2241,7 +2241,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -2251,7 +2251,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -2281,20 +2281,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.97,
           "basis": -0.75,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "bunge-cb",
@@ -2309,7 +2309,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Soybeans",
@@ -2323,7 +2323,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.52
             },
@@ -2333,7 +2333,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.52
             },
@@ -2343,7 +2343,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.57
             },
@@ -2353,7 +2353,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.53
             },
@@ -2363,7 +2363,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.58
             },
@@ -2373,7 +2373,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.05,
               "cash": 12.72
             },
@@ -2383,7 +2383,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.05,
               "cash": 12.72
             },
@@ -2413,20 +2413,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.45,
               "cash": 11.63
             }
           ],
           "cash": 12.52,
           "basis": -0.2,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "burr",
@@ -2441,7 +2441,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -2545,7 +2545,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.61,
               "cash": 4.29
             }
@@ -2569,7 +2569,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.77,
               "cash": 11.95
             },
@@ -2579,7 +2579,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -2589,7 +2589,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -2599,7 +2599,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.05
             },
@@ -2609,7 +2609,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -2619,7 +2619,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.68,
               "cash": 12.09
             },
@@ -2629,7 +2629,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -2659,20 +2659,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.9,
               "cash": 11.18
             }
           ],
           "cash": 11.95,
           "basis": -0.77,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "cargill-blair",
@@ -2687,7 +2687,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -2791,7 +2791,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.2,
               "cash": 4.7
             }
@@ -2804,7 +2804,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "cedar-bluffs",
@@ -2819,7 +2819,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -2923,7 +2923,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -2947,7 +2947,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -2957,7 +2957,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -2967,7 +2967,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.12
             },
@@ -2977,7 +2977,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -2987,7 +2987,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -2997,7 +2997,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.62,
               "cash": 12.15
             },
@@ -3007,7 +3007,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.57,
               "cash": 12.2
             },
@@ -3037,20 +3037,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.84,
               "cash": 11.24
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "ceresco",
@@ -3065,7 +3065,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -3169,7 +3169,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -3193,7 +3193,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -3203,7 +3203,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.67,
               "cash": 12.05
             },
@@ -3213,7 +3213,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.12
             },
@@ -3223,7 +3223,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -3233,7 +3233,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -3243,7 +3243,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.62,
               "cash": 12.15
             },
@@ -3253,7 +3253,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.57,
               "cash": 12.2
             },
@@ -3283,20 +3283,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.84,
               "cash": 11.24
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "columbus",
@@ -3311,7 +3311,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -3415,7 +3415,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.39,
               "cash": 4.51
             }
@@ -3439,7 +3439,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -3449,7 +3449,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -3459,7 +3459,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.12
             },
@@ -3469,7 +3469,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -3479,7 +3479,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -3489,7 +3489,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.62,
               "cash": 12.15
             },
@@ -3499,7 +3499,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.57,
               "cash": 12.2
             },
@@ -3529,20 +3529,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "cook",
@@ -3557,7 +3557,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -3661,7 +3661,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.61,
               "cash": 4.29
             }
@@ -3685,7 +3685,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.77,
               "cash": 11.95
             },
@@ -3695,7 +3695,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -3705,7 +3705,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -3715,7 +3715,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.05
             },
@@ -3725,7 +3725,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -3735,7 +3735,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.68,
               "cash": 12.09
             },
@@ -3745,7 +3745,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -3775,20 +3775,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.9,
               "cash": 11.18
             }
           ],
           "cash": 11.95,
           "basis": -0.77,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "duncan",
@@ -3803,7 +3803,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -3907,7 +3907,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.55,
               "cash": 4.35
             }
@@ -3931,7 +3931,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -3941,7 +3941,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -3951,7 +3951,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -3961,7 +3961,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.05
             },
@@ -3971,7 +3971,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -3981,7 +3981,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.68,
               "cash": 12.09
             },
@@ -3991,7 +3991,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -4021,20 +4021,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.9,
               "cash": 11.18
             }
           ],
           "cash": 11.97,
           "basis": -0.75,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "dwight",
@@ -4049,7 +4049,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -4153,7 +4153,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.57,
               "cash": 4.33
             }
@@ -4177,7 +4177,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -4187,7 +4187,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -4197,7 +4197,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -4207,7 +4207,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.1
             },
@@ -4217,7 +4217,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -4227,7 +4227,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -4237,7 +4237,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -4267,20 +4267,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "e-energy-adams",
@@ -4295,7 +4295,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -4399,7 +4399,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.42,
               "cash": 4.48
             }
@@ -4412,7 +4412,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "eagle",
@@ -4427,7 +4427,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -4531,7 +4531,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -4555,7 +4555,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -4565,7 +4565,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -4575,7 +4575,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -4585,7 +4585,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -4595,7 +4595,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -4605,7 +4605,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -4615,7 +4615,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -4645,20 +4645,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.97,
           "basis": -0.75,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "elk-creek",
@@ -4673,7 +4673,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -4777,7 +4777,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.61,
               "cash": 4.29
             }
@@ -4801,7 +4801,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.78,
               "cash": 11.94
             },
@@ -4811,7 +4811,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -4821,7 +4821,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -4831,7 +4831,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.03
             },
@@ -4841,7 +4841,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -4851,7 +4851,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.7,
               "cash": 12.07
             },
@@ -4861,7 +4861,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.65,
               "cash": 12.12
             },
@@ -4891,14 +4891,14 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.92,
               "cash": 11.16
             }
           ],
           "cash": 11.94,
           "basis": -0.78,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
@@ -4906,7 +4906,7 @@
         {
           "name": "HRW Wheat",
           "color": "wheat",
-          "price": "$5.55",
+          "price": "$5.54",
           "source": "Frontier",
           "bids": [
             {
@@ -4915,9 +4915,9 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -4925,9 +4925,9 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -4940,15 +4940,15 @@
               "cash": 5.79
             }
           ],
-          "cash": 5.55,
+          "cash": 5.54,
           "basis": -0.95,
-          "futuresChange": 0.1375,
+          "futuresChange": 0.1275,
           "basisMonth": "Mar 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "elmwood",
@@ -4963,7 +4963,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -5067,7 +5067,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -5091,7 +5091,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.73,
               "cash": 11.99
             },
@@ -5101,7 +5101,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -5111,7 +5111,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -5121,7 +5121,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -5131,7 +5131,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -5141,7 +5141,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -5151,7 +5151,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -5181,20 +5181,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.99,
           "basis": -0.73,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "garrison",
@@ -5209,7 +5209,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -5313,7 +5313,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -5337,7 +5337,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -5347,7 +5347,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -5357,7 +5357,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -5367,7 +5367,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.1
             },
@@ -5377,7 +5377,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -5387,7 +5387,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -5397,7 +5397,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -5427,20 +5427,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "green-plains-cc",
@@ -5455,7 +5455,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -5519,7 +5519,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.3,
               "cash": 4.6
             }
@@ -5532,7 +5532,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "greenwood",
@@ -5547,7 +5547,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -5651,7 +5651,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.54,
               "cash": 4.36
             }
@@ -5675,7 +5675,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -5685,7 +5685,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -5695,7 +5695,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.13
             },
@@ -5705,7 +5705,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.12
             },
@@ -5715,7 +5715,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.57,
               "cash": 12.16
             },
@@ -5725,7 +5725,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -5735,7 +5735,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.56,
               "cash": 12.21
             },
@@ -5765,20 +5765,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.83,
               "cash": 11.25
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "lincoln",
@@ -5793,7 +5793,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -5897,7 +5897,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.46,
               "cash": 4.44
             }
@@ -5921,7 +5921,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -5931,7 +5931,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.13
             },
@@ -5941,7 +5941,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.51,
               "cash": 12.21
             },
@@ -5951,7 +5951,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.53,
               "cash": 12.2
             },
@@ -5961,7 +5961,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.49,
               "cash": 12.24
             },
@@ -5971,7 +5971,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.53,
               "cash": 12.24
             },
@@ -5981,7 +5981,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.48,
               "cash": 12.29
             },
@@ -6011,20 +6011,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.75,
               "cash": 11.33
             }
           ],
           "cash": 12.06,
           "basis": -0.66,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "manley",
@@ -6039,7 +6039,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -6143,7 +6143,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -6167,7 +6167,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.73,
               "cash": 11.99
             },
@@ -6177,7 +6177,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -6187,7 +6187,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -6197,7 +6197,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -6207,7 +6207,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -6217,7 +6217,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -6227,7 +6227,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -6257,20 +6257,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.99,
           "basis": -0.73,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "mead",
@@ -6285,7 +6285,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -6389,7 +6389,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.45,
               "cash": 4.45
             }
@@ -6413,7 +6413,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -6423,7 +6423,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.65,
               "cash": 12.07
             },
@@ -6433,7 +6433,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.57,
               "cash": 12.15
             },
@@ -6443,7 +6443,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -6453,7 +6453,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.55,
               "cash": 12.18
             },
@@ -6463,7 +6463,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.59,
               "cash": 12.18
             },
@@ -6473,7 +6473,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.54,
               "cash": 12.23
             },
@@ -6503,20 +6503,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.81,
               "cash": 11.27
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "murdock",
@@ -6531,7 +6531,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -6635,7 +6635,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -6659,7 +6659,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -6669,7 +6669,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -6679,7 +6679,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -6689,7 +6689,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -6699,7 +6699,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -6709,7 +6709,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -6719,7 +6719,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -6749,14 +6749,14 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.98,
           "basis": -0.74,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
@@ -6764,7 +6764,7 @@
         {
           "name": "HRW Wheat",
           "color": "wheat",
-          "price": "$5.57",
+          "price": "$5.56",
           "source": "Frontier",
           "bids": [
             {
@@ -6773,9 +6773,9 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.93,
-              "cash": 5.57
+              "cash": 5.56
             },
             {
               "crop": "Wheat - HRW",
@@ -6783,9 +6783,9 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.93,
-              "cash": 5.57
+              "cash": 5.56
             },
             {
               "crop": "Wheat - HRW",
@@ -6798,15 +6798,15 @@
               "cash": 5.79
             }
           ],
-          "cash": 5.57,
+          "cash": 5.56,
           "basis": -0.93,
-          "futuresChange": 0.1375,
+          "futuresChange": 0.1275,
           "basisMonth": "Mar 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "mynard",
@@ -6821,7 +6821,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -6925,7 +6925,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.55,
               "cash": 4.35
             }
@@ -6949,7 +6949,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.72,
               "cash": 12
             },
@@ -6959,7 +6959,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -6969,7 +6969,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.1
             },
@@ -6979,7 +6979,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -6989,7 +6989,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.13
             },
@@ -6999,7 +6999,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.64,
               "cash": 12.13
             },
@@ -7009,7 +7009,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.59,
               "cash": 12.18
             },
@@ -7039,20 +7039,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.86,
               "cash": 11.22
             }
           ],
           "cash": 12,
           "basis": -0.72,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "nebraska-city",
@@ -7067,7 +7067,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -7171,7 +7171,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -7195,7 +7195,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -7205,7 +7205,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -7215,7 +7215,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -7225,7 +7225,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.1
             },
@@ -7235,7 +7235,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -7245,7 +7245,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -7255,7 +7255,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -7285,20 +7285,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 11.97,
           "basis": -0.75,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "norfolk-crush",
@@ -7313,7 +7313,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Soybeans",
@@ -7327,7 +7327,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.52
             },
@@ -7337,7 +7337,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.1,
               "cash": 12.62
             },
@@ -7347,7 +7347,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.57
             },
@@ -7357,7 +7357,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.2,
               "cash": 12.53
             },
@@ -7367,7 +7367,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.15,
               "cash": 12.58
             },
@@ -7377,7 +7377,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.15,
               "cash": 12.62
             },
@@ -7387,7 +7387,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.1,
               "cash": 12.67
             },
@@ -7417,20 +7417,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.55,
               "cash": 11.53
             }
           ],
           "cash": 12.52,
           "basis": -0.2,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "north-bend",
@@ -7445,7 +7445,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -7549,7 +7549,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.46,
               "cash": 4.44
             }
@@ -7562,7 +7562,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "osceola",
@@ -7577,7 +7577,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -7681,7 +7681,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -7705,7 +7705,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.72,
               "cash": 12
             },
@@ -7715,7 +7715,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -7725,7 +7725,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -7735,7 +7735,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.1
             },
@@ -7745,7 +7745,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -7755,7 +7755,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -7765,7 +7765,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -7795,20 +7795,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 12,
           "basis": -0.72,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "otoe",
@@ -7823,7 +7823,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -7927,7 +7927,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.66,
               "cash": 4.24
             }
@@ -7951,7 +7951,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.72,
               "cash": 12
             },
@@ -7961,7 +7961,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -7971,7 +7971,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -7981,7 +7981,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -7991,7 +7991,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -8001,7 +8001,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -8011,7 +8011,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -8041,20 +8041,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 12,
           "basis": -0.72,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "palmyra",
@@ -8069,7 +8069,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -8173,7 +8173,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -8197,7 +8197,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.73,
               "cash": 11.99
             },
@@ -8207,7 +8207,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -8217,7 +8217,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -8227,7 +8227,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -8237,7 +8237,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -8247,7 +8247,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -8257,7 +8257,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -8287,20 +8287,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.99,
           "basis": -0.73,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "prague",
@@ -8315,7 +8315,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -8419,7 +8419,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -8443,7 +8443,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.72,
               "cash": 12
             },
@@ -8453,7 +8453,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -8463,7 +8463,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -8473,7 +8473,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.1
             },
@@ -8483,7 +8483,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.59,
               "cash": 12.14
             },
@@ -8493,7 +8493,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -8503,7 +8503,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -8533,20 +8533,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.85,
               "cash": 11.23
             }
           ],
           "cash": 12,
           "basis": -0.72,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "schuyler",
@@ -8561,7 +8561,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -8665,7 +8665,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.46,
               "cash": 4.44
             }
@@ -8689,7 +8689,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.65,
               "cash": 12.07
             },
@@ -8699,7 +8699,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.11
             },
@@ -8709,7 +8709,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.54,
               "cash": 12.18
             },
@@ -8719,7 +8719,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.56,
               "cash": 12.17
             },
@@ -8729,7 +8729,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.52,
               "cash": 12.21
             },
@@ -8739,7 +8739,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.56,
               "cash": 12.21
             },
@@ -8749,7 +8749,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.51,
               "cash": 12.26
             },
@@ -8779,14 +8779,14 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.8,
               "cash": 11.28
             }
           ],
           "cash": 12.07,
           "basis": -0.65,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
@@ -8794,7 +8794,7 @@
         {
           "name": "HRW Wheat",
           "color": "wheat",
-          "price": "$5.57",
+          "price": "$5.56",
           "source": "Frontier",
           "bids": [
             {
@@ -8803,9 +8803,9 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.93,
-              "cash": 5.57
+              "cash": 5.56
             },
             {
               "crop": "Wheat - HRW",
@@ -8813,9 +8813,9 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.93,
-              "cash": 5.57
+              "cash": 5.56
             },
             {
               "crop": "Wheat - HRW",
@@ -8828,15 +8828,15 @@
               "cash": 5.79
             }
           ],
-          "cash": 5.57,
+          "cash": 5.56,
           "basis": -0.93,
-          "futuresChange": 0.1375,
+          "futuresChange": 0.1275,
           "basisMonth": "Mar 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "silver-creek",
@@ -8851,7 +8851,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -8955,7 +8955,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.46,
               "cash": 4.44
             }
@@ -8979,7 +8979,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -8989,7 +8989,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.04
             },
@@ -8999,7 +8999,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.1
             },
@@ -9009,7 +9009,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -9019,7 +9019,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.13
             },
@@ -9029,7 +9029,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.64,
               "cash": 12.13
             },
@@ -9039,7 +9039,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.59,
               "cash": 12.18
             },
@@ -9069,20 +9069,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.86,
               "cash": 11.22
             }
           ],
           "cash": 12.02,
           "basis": -0.7,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "sire-cb",
@@ -9097,7 +9097,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -9201,7 +9201,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.4,
               "cash": 4.5
             }
@@ -9214,7 +9214,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "st-mary",
@@ -9229,7 +9229,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -9333,7 +9333,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.61,
               "cash": 4.29
             }
@@ -9357,7 +9357,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -9367,7 +9367,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -9377,7 +9377,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -9387,7 +9387,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -9397,7 +9397,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -9407,7 +9407,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -9417,7 +9417,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -9447,20 +9447,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.98,
           "basis": -0.74,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "syracuse",
@@ -9475,7 +9475,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -9579,7 +9579,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.5,
               "cash": 4.4
             }
@@ -9592,7 +9592,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "tarnov",
@@ -9607,7 +9607,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -9711,7 +9711,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -9735,7 +9735,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.74,
               "cash": 11.98
             },
@@ -9745,7 +9745,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -9755,7 +9755,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -9765,7 +9765,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -9775,7 +9775,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -9785,7 +9785,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -9795,7 +9795,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -9825,20 +9825,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 11.98,
           "basis": -0.74,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "tecumsech",
@@ -9853,7 +9853,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -9957,7 +9957,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.61,
               "cash": 4.29
             }
@@ -9981,7 +9981,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.76,
               "cash": 11.96
             },
@@ -9991,7 +9991,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.73,
               "cash": 11.99
             },
@@ -10001,7 +10001,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -10011,7 +10011,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.68,
               "cash": 12.05
             },
@@ -10021,7 +10021,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -10031,7 +10031,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.68,
               "cash": 12.09
             },
@@ -10041,7 +10041,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.63,
               "cash": 12.14
             },
@@ -10071,14 +10071,14 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.9,
               "cash": 11.18
             }
           ],
           "cash": 11.96,
           "basis": -0.76,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
@@ -10086,7 +10086,7 @@
         {
           "name": "HRW Wheat",
           "color": "wheat",
-          "price": "$5.55",
+          "price": "$5.54",
           "source": "Frontier",
           "bids": [
             {
@@ -10095,9 +10095,9 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -10105,9 +10105,9 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.1375,
+              "futuresChange": 0.1275,
               "basis": -0.95,
-              "cash": 5.55
+              "cash": 5.54
             },
             {
               "crop": "Wheat - HRW",
@@ -10120,15 +10120,15 @@
               "cash": 5.79
             }
           ],
-          "cash": 5.55,
+          "cash": 5.54,
           "basis": -0.95,
-          "futuresChange": 0.1375,
+          "futuresChange": 0.1275,
           "basisMonth": "Mar 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "tecumseh-north",
@@ -10143,7 +10143,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -10247,7 +10247,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.56,
               "cash": 4.34
             }
@@ -10260,7 +10260,7 @@
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "wahoo",
@@ -10275,7 +10275,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -10379,7 +10379,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.52,
               "cash": 4.38
             }
@@ -10403,7 +10403,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -10413,7 +10413,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.7,
               "cash": 12.02
             },
@@ -10423,7 +10423,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.1
             },
@@ -10433,7 +10433,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.09
             },
@@ -10443,7 +10443,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.13
             },
@@ -10453,7 +10453,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.64,
               "cash": 12.13
             },
@@ -10463,7 +10463,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.59,
               "cash": 12.18
             },
@@ -10493,20 +10493,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.86,
               "cash": 11.22
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "walton",
@@ -10521,7 +10521,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -10625,7 +10625,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.59,
               "cash": 4.31
             }
@@ -10649,7 +10649,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -10659,7 +10659,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -10669,7 +10669,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -10679,7 +10679,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.07
             },
@@ -10689,7 +10689,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -10699,7 +10699,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.66,
               "cash": 12.11
             },
@@ -10709,7 +10709,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.61,
               "cash": 12.16
             },
@@ -10739,20 +10739,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.88,
               "cash": 11.2
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "waverly",
@@ -10767,7 +10767,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -10871,7 +10871,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.51,
               "cash": 4.39
             }
@@ -10895,7 +10895,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.67,
               "cash": 12.05
             },
@@ -10905,7 +10905,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.64,
               "cash": 12.08
             },
@@ -10915,7 +10915,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.56,
               "cash": 12.16
             },
@@ -10925,7 +10925,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -10935,7 +10935,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.54,
               "cash": 12.19
             },
@@ -10945,7 +10945,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.58,
               "cash": 12.19
             },
@@ -10955,7 +10955,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.53,
               "cash": 12.24
             },
@@ -10985,20 +10985,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.8,
               "cash": 11.28
             }
           ],
           "cash": 12.05,
           "basis": -0.67,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "weston",
@@ -11013,7 +11013,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -11117,7 +11117,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.54,
               "cash": 4.36
             }
@@ -11141,7 +11141,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.75,
               "cash": 11.97
             },
@@ -11151,7 +11151,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.71,
               "cash": 12.01
             },
@@ -11161,7 +11161,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.63,
               "cash": 12.09
             },
@@ -11171,7 +11171,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.65,
               "cash": 12.08
             },
@@ -11181,7 +11181,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.61,
               "cash": 12.12
             },
@@ -11191,7 +11191,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.65,
               "cash": 12.12
             },
@@ -11201,7 +11201,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.6,
               "cash": 12.17
             },
@@ -11231,20 +11231,20 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.87,
               "cash": 11.21
             }
           ],
           "cash": 11.97,
           "basis": -0.75,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     },
     {
       "id": "yanka-david-city",
@@ -11260,7 +11260,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "11/30/26 03:49 AM",
+      "sourceUpdated": "11/30/26 03:59 AM",
       "crops": [
         {
           "name": "Corn",
@@ -11364,7 +11364,7 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Dec 27",
-              "futuresChange": -0.0125,
+              "futuresChange": -0.01,
               "basis": -0.49,
               "cash": 4.41
             }
@@ -11389,7 +11389,7 @@
               "deliveryEnd": "2026-11-30",
               "delivery": "11/01/26-11/30/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.69,
               "cash": 12.03
             },
@@ -11399,7 +11399,7 @@
               "deliveryEnd": "2026-12-31",
               "delivery": "12/01/26-12/31/26",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.66,
               "cash": 12.06
             },
@@ -11409,7 +11409,7 @@
               "deliveryEnd": "2027-01-31",
               "delivery": "01/01/27-01/31/27",
               "basisMonth": "Jan 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.6,
               "cash": 12.12
             },
@@ -11419,7 +11419,7 @@
               "deliveryEnd": "2027-02-28",
               "delivery": "02/01/27-02/28/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.62,
               "cash": 12.11
             },
@@ -11429,7 +11429,7 @@
               "deliveryEnd": "2027-03-31",
               "delivery": "03/01/27-03/31/27",
               "basisMonth": "Mar 27",
-              "futuresChange": 0.0525,
+              "futuresChange": 0.055,
               "basis": -0.58,
               "cash": 12.15
             },
@@ -11439,7 +11439,7 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.62,
               "cash": 12.15
             },
@@ -11449,7 +11449,7 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.0425,
+              "futuresChange": 0.0475,
               "basis": -0.57,
               "cash": 12.2
             },
@@ -11479,21 +11479,21 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0225,
+              "futuresChange": 0.025,
               "basis": -0.84,
               "cash": 11.24
             }
           ],
           "cash": 12.03,
           "basis": -0.69,
-          "futuresChange": 0.0525,
+          "futuresChange": 0.055,
           "basisMonth": "Jan 27",
           "deliveryStart": "2026-11-01",
           "deliveryEnd": "2026-11-30",
           "location": "David City - Elevator"
         }
       ],
-      "lastSuccessAt": "2026-11-30T10:00:01.036Z"
+      "lastSuccessAt": "2026-11-30T10:10:00.877Z"
     }
   ]
 }
