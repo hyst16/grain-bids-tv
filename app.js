@@ -294,12 +294,14 @@
     var dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
     var t = (parseInt(parts.hour, 10) % 24) * 60 + parseInt(parts.minute, 10);
     var weekday = dow >= 1 && dow <= 5;
-    if (weekday && t < 7 * 60 + 45) return { open: true };                       // overnight, after midnight
-    if (weekday && t >= 8 * 60 + 30 && t < 13 * 60 + 20) return { open: true };  // day session
-    if (dow <= 4 && t >= 19 * 60) return { open: true };                         // Sun–Thu evening
-    if (weekday && t < 8 * 60 + 30) return { open: false, text: 'Market opens 8:30 AM' };
-    if (dow >= 1 && dow <= 4) return { open: false, text: 'Market closed · Reopens 7 PM' };
-    return { open: false, text: 'Market closed · Reopens Sun 7 PM' };
+    // Offices are mostly empty overnight, so every non-day state points to the 8:30 AM open.
+    var overnight = { open: true, text: 'Overnight session · Day session 8:30 AM' };
+    if (weekday && t >= 8 * 60 + 30 && t < 13 * 60 + 20) return { open: true, text: 'Day session open' };
+    if (weekday && t < 7 * 60 + 45) return overnight;                            // after midnight
+    if (dow <= 4 && t >= 19 * 60) return overnight;                              // Sun–Thu evening
+    if (weekday && t < 8 * 60 + 30) return { open: false, text: 'Day session opens 8:30 AM' };
+    if (dow >= 1 && dow <= 4) return { open: false, text: 'Market closed · Opens 8:30 AM' };
+    return { open: false, text: 'Market closed · Opens Mon 8:30 AM' };
   }
 
   function renderUpdated(payload, loc) {
@@ -308,7 +310,7 @@
     // Prefer when Frontier last changed the bids; fall back to when we last checked.
     ui.updatedTime.textContent = source || (ts ? fmtTime(ts) : '—');
     var mkt = marketStatus();
-    ui.marketStatus.textContent = mkt.open ? 'Market open' : mkt.text;
+    ui.marketStatus.textContent = mkt.text;
     ui.marketStatus.className = 'market-status ' + (mkt.open ? 'is-open' : 'is-closed');
     ui.checkedTime.textContent = ts ? 'Checked ' + fmtTime(ts).split(' · ')[0] : '';
     var ageMin = ts ? (Date.now() - Date.parse(ts)) / 60000 : Infinity;
