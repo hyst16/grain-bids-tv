@@ -1,6 +1,8 @@
 {
-  "checkedAt": "2026-12-09T00:00:00.622Z",
-  "ok": true,
-  "problems": [],
-  "summary": "55 widget locations, 52 pages; hidden (no bids): Howells - CPM, Martell. Widget updated 12/08/26 05:29 PM."
+  "checkedAt": "2026-12-09T00:10:00.743Z",
+  "ok": false,
+  "problems": [
+    "Could not read Frontier's cash bids widget: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.frontiercooperative.com/grain/cash-bids\", waiting until \"domcontentloaded\"\n"
+  ],
+  "summary": null
 }
