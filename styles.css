@@ -135,6 +135,13 @@ html, body {
 }
 .updated-time { font-size: 2.625rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
 .checked-time { font-size: 1.25rem; opacity: 0.75; font-variant-numeric: tabular-nums; }
+.status-line { display: flex; align-items: center; gap: 0.875rem; }
+.market-status { font-size: 1.25rem; display: inline-flex; align-items: center; gap: 0.5rem; }
+.market-status::before { content: ""; width: 0.625rem; height: 0.625rem; border-radius: 50%; background: currentColor; }
+.market-status.is-open { color: #7cc47f; }
+.market-status.is-closed { color: #fff; opacity: 0.75; }
+.market-status.is-closed::before { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+.market-status + .checked-time::before { content: "·"; margin-right: 0.875rem; }
 
 .top-bar.is-stale { background: var(--stale); border-bottom-color: var(--stale); }
 .top-bar.is-stale .updated-label { color: #fff; }

@@ -99,8 +99,12 @@
     upd.appendChild(el('span', 'updated-label', 'Bids updated'));
     ui.updatedTime = el('span', 'updated-time', 'Loading…');
     upd.appendChild(ui.updatedTime);
+    var status = el('span', 'status-line');
+    ui.marketStatus = el('span', 'market-status');
+    status.appendChild(ui.marketStatus);
     ui.checkedTime = el('span', 'checked-time');
-    upd.appendChild(ui.checkedTime);
+    status.appendChild(ui.checkedTime);
+    upd.appendChild(status);
     top.appendChild(upd);
 
     ui.board = el('main', 'board');
@@ -279,11 +283,33 @@
     return parseInt(m[4], 10) + ':' + m[5] + ' ' + m[6].toUpperCase() + ' CT · ' + day;
   }
 
+  // CME grain futures hours (Central): Sun–Fri 7:00 PM–7:45 AM overnight and Mon–Fri
+  // 8:30 AM–1:20 PM day session. Bids don't change while futures are closed, so say so
+  // instead of letting an old "Bids updated" time look like a broken screen.
+  // Exchange holidays aren't listed here; on those days it may say open when it isn't.
+  function marketStatus(now) {
+    var parts = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
+      .formatToParts(now || new Date()).forEach(function (p) { parts[p.type] = p.value; });
+    var dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
+    var t = (parseInt(parts.hour, 10) % 24) * 60 + parseInt(parts.minute, 10);
+    var weekday = dow >= 1 && dow <= 5;
+    if (weekday && t < 7 * 60 + 45) return { open: true };                       // overnight, after midnight
+    if (weekday && t >= 8 * 60 + 30 && t < 13 * 60 + 20) return { open: true };  // day session
+    if (dow <= 4 && t >= 19 * 60) return { open: true };                         // Sun–Thu evening
+    if (weekday && t < 8 * 60 + 30) return { open: false, text: 'Market opens 8:30 AM' };
+    if (dow >= 1 && dow <= 4) return { open: false, text: 'Market closed · Reopens 7 PM' };
+    return { open: false, text: 'Market closed · Reopens Sun 7 PM' };
+  }
+
   function renderUpdated(payload, loc) {
     var ts = payload && payload.generatedAt;
     var source = fmtSourceTime((loc && loc.sourceUpdated) || (payload && payload.sourceUpdated));
     // Prefer when Frontier last changed the bids; fall back to when we last checked.
     ui.updatedTime.textContent = source || (ts ? fmtTime(ts) : '—');
+    var mkt = marketStatus();
+    ui.marketStatus.textContent = mkt.open ? 'Market open' : mkt.text;
+    ui.marketStatus.className = 'market-status ' + (mkt.open ? 'is-open' : 'is-closed');
     ui.checkedTime.textContent = ts ? 'Checked ' + fmtTime(ts).split(' · ')[0] : '';
     var ageMin = ts ? (Date.now() - Date.parse(ts)) / 60000 : Infinity;
     ui.topBar.classList.toggle('is-stale', !(ageMin < STALE_MINUTES));
