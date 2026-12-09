@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      handoff_from:
+        description: 'Run id of the loop that started this one (leave blank when starting by hand)'
+        required: false
+        default: ''
   # Code pushes start a loop too (the bot's own data commits don't trigger workflows).
   push:
     branches: [main]
@@ -27,10 +32,25 @@ jobs:
     steps:
       - name: Skip if a loop is already running
         id: guard
+        env:
+          # The loop that dispatched this run is still "in progress" for a few seconds while it
+          # shuts down. It must not count, or the replacement sees it and skips (that race left
+          # the bids stale on 2026-12-09 from 8:30 AM Central until restarted).
+          HANDOFF_FROM: ${{ inputs.handoff_from }}
         run: |
-          older=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow update-grain-bids.yml \
-            --status in_progress --json databaseId \
-            --jq "[.[] | select(.databaseId < $GITHUB_RUN_ID)] | length")
+          count_older() {
+            gh run list --repo "$GITHUB_REPOSITORY" --workflow update-grain-bids.yml \
+              --status in_progress --json databaseId \
+              --jq "[.[] | select(.databaseId < $GITHUB_RUN_ID and (.databaseId | tostring) != \"${HANDOFF_FROM}\")] | length"
+          }
+          # A loop that is only finishing up also shows as in progress, so look a few times over
+          # ~90s before deciding another loop really owns the scraping.
+          older=0
+          for attempt in 1 2 3 4; do
+            older=$(count_older || echo 0)
+            [ "${older:-0}" -gt 0 ] || break
+            if [ "$attempt" -lt 4 ]; then sleep 30; fi
+          done
           if [ "${older:-0}" -gt 0 ]; then
             echo "Another loop is already scraping; exiting."
             echo "skip=true" >> "$GITHUB_OUTPUT"
@@ -110,4 +130,4 @@ jobs:
 
       - name: Start the next loop
         if: always() && steps.guard.outputs.skip == 'false'
-        run: gh workflow run update-grain-bids.yml --repo "$GITHUB_REPOSITORY" --ref main
+        run: gh workflow run update-grain-bids.yml --repo "$GITHUB_REPOSITORY" --ref main -f handoff_from="$GITHUB_RUN_ID"
