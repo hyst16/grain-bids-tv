@@ -283,25 +283,107 @@
     return parseInt(m[4], 10) + ':' + m[5] + ' ' + m[6].toUpperCase() + ' CT · ' + day;
   }
 
-  // CME grain futures hours (Central): Sun–Fri 7:00 PM–7:45 AM overnight and Mon–Fri
-  // 8:30 AM–1:20 PM day session. Bids don't change while futures are closed, so say so
+  // ---------- Market hours ----------
+  // CME grain futures hours (Central): overnight 7:00 PM–7:45 AM ahead of each trading day
+  // and the day session 8:30 AM–1:20 PM. Bids don't change while futures are closed, so say so
   // instead of letting an old "Bids updated" time look like a broken screen.
-  // Exchange holidays aren't listed here; on those days it may say open when it isn't.
+  // Holidays are worked out from the rules below, so no list needs updating each year. CME
+  // publishes the final hours about two weeks ahead of each holiday:
+  // https://www.cmegroup.com/tools-information/holiday-calendar.html
+  var DAY_MS = 86400000;
+  var DAY_OPEN = 8 * 60 + 30, DAY_CLOSE = 13 * 60 + 20, EARLY_CLOSE = 12 * 60 + 5;
+  var NIGHT_OPEN = 19 * 60, NIGHT_CLOSE = 7 * 60 + 45;
+  var DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var holidayCache = {};
+
+  function utcDay(y, m, d) { return Date.UTC(y, m, d); }      // a calendar date (m is 0-based)
+
+  // Day of month of the nth `dow` in month m; n = -1 for the last one.
+  function nthDow(y, m, dow, n) {
+    if (n > 0) return 1 + (dow - new Date(utcDay(y, m, 1)).getUTCDay() + 7) % 7 + (n - 1) * 7;
+    var last = new Date(utcDay(y, m + 1, 0));
+    return last.getUTCDate() - (last.getUTCDay() - dow + 7) % 7;
+  }
+
+  function easter(y) {                                          // Gregorian Easter Sunday
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4;
+    var f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+    var h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4;
+    var l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    var month = Math.floor((h + l - 7 * m + 114) / 31), day = ((h + l - 7 * m + 114) % 31) + 1;
+    return utcDay(y, month - 1, day);
+  }
+
+  // Fixed-date holidays on a weekend move to Friday or Monday (except New Year's on a Saturday).
+  function observed(y, m, d, skipSaturday) {
+    var t = utcDay(y, m, d), dow = new Date(t).getUTCDay();
+    if (dow === 6) return skipSaturday ? null : t - DAY_MS;
+    if (dow === 0) return t + DAY_MS;
+    return t;
+  }
+
+  function grainCalendar(y) {
+    if (holidayCache[y]) return holidayCache[y];
+    var closed = {}, early = {};
+    function add(t, name) { if (t != null) closed[t] = name; }
+    add(observed(y, 0, 1, true), "New Year's Day");
+    add(utcDay(y, 0, nthDow(y, 0, 1, 3)), 'MLK Day');
+    add(utcDay(y, 1, nthDow(y, 1, 1, 3)), "Presidents' Day");
+    add(easter(y) - 2 * DAY_MS, 'Good Friday');
+    add(utcDay(y, 4, nthDow(y, 4, 1, -1)), 'Memorial Day');
+    add(observed(y, 5, 19), 'Juneteenth');
+    add(observed(y, 6, 4), 'Independence Day');
+    add(utcDay(y, 8, nthDow(y, 8, 1, 1)), 'Labor Day');
+    var thanksgiving = utcDay(y, 10, nthDow(y, 10, 4, 4));
+    add(thanksgiving, 'Thanksgiving');
+    add(observed(y, 11, 25), 'Christmas');
+    // Early 12:05 PM close: the day after Thanksgiving, and Christmas Eve on a weekday.
+    early[thanksgiving + DAY_MS] = true;
+    var eve = utcDay(y, 11, 24), eveDow = new Date(eve).getUTCDay();
+    if (eveDow >= 1 && eveDow <= 5 && !closed[eve]) early[eve] = true;
+    return (holidayCache[y] = { closed: closed, early: early });
+  }
+
+  function tradingDay(t) {
+    var dow = new Date(t).getUTCDay();
+    var cal = grainCalendar(new Date(t).getUTCFullYear());
+    var holiday = cal.closed[t] || null;
+    return {
+      trading: dow >= 1 && dow <= 5 && !holiday,
+      holiday: holiday,
+      close: cal.early[t] ? EARLY_CLOSE : DAY_CLOSE
+    };
+  }
+
+  function fmtMinutes(min) {
+    var h = Math.floor(min / 60), m = min % 60;
+    return ((h + 11) % 12 + 1) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? ' AM' : ' PM');
+  }
+
   function marketStatus(now) {
-    var parts = {};
-    new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
-      .formatToParts(now || new Date()).forEach(function (p) { parts[p.type] = p.value; });
-    var dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
-    var t = (parseInt(parts.hour, 10) % 24) * 60 + parseInt(parts.minute, 10);
-    var weekday = dow >= 1 && dow <= 5;
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: 'numeric', day: 'numeric',
+      hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
+      .formatToParts(now || new Date()).forEach(function (x) { p[x.type] = x.value; });
+    var today = utcDay(+p.year, +p.month - 1, +p.day);
+    var t = (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10);
+    var day = tradingDay(today);
+    var tomorrow = tradingDay(today + DAY_MS);
     // Offices are mostly empty overnight, so every non-day state points to the 8:30 AM open.
     var overnight = { open: true, text: 'Overnight session · Day session 8:30 AM' };
-    if (weekday && t >= 8 * 60 + 30 && t < 13 * 60 + 20) return { open: true, text: 'Day session open' };
-    if (weekday && t < 7 * 60 + 45) return overnight;                            // after midnight
-    if (dow <= 4 && t >= 19 * 60) return overnight;                              // Sun–Thu evening
-    if (weekday && t < 8 * 60 + 30) return { open: false, text: 'Day session opens 8:30 AM' };
-    if (dow >= 1 && dow <= 4) return { open: false, text: 'Market closed · Opens 8:30 AM' };
-    return { open: false, text: 'Market closed · Opens Mon 8:30 AM' };
+
+    if (day.trading && t >= DAY_OPEN && t < day.close) {
+      return { open: true, text: day.close === DAY_CLOSE ? 'Day session open' : 'Day session open · Early close ' + fmtMinutes(day.close) };
+    }
+    if (day.trading && t < NIGHT_CLOSE) return overnight;
+    if (tomorrow.trading && t >= NIGHT_OPEN) return overnight;
+    if (day.trading && t < DAY_OPEN) return { open: false, text: 'Day session opens 8:30 AM' };
+
+    var next = today + DAY_MS;
+    while (!tradingDay(next).trading) next += DAY_MS;
+    var when = next === today + DAY_MS ? '' : DOW[new Date(next).getUTCDay()] + ' ';
+    var lead = day.holiday ? 'Closed for ' + day.holiday : 'Market closed';
+    return { open: false, text: lead + ' · Opens ' + when + '8:30 AM' };
   }
 
   function renderUpdated(payload, loc) {
