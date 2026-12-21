@@ -1,6 +1,8 @@
 {
-  "checkedAt": "2026-12-21T22:20:00.913Z",
-  "ok": true,
-  "problems": [],
-  "summary": "53 widget locations, 52 pages. Widget updated 12/21/26 01:15 PM."
+  "checkedAt": "2026-12-21T22:30:01.169Z",
+  "ok": false,
+  "problems": [
+    "Could not read Frontier's cash bids widget: frame.waitForSelector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator('.bid-group .bid-table-row')\n [at https://www.frontiercooperative.com/grain/cash-bids; text: GRAIN\nAGRONOMY\nENERGY\nNUTRITION\nABOUT\nCAREERS\nSAFETY\nPLANNING SERVICES\nNEWS\nLOCATIONS\nCONTACT\nCUSTOMER LOGIN\nDetailed Cash Bids\n\nWelcome To Frontier Cooperative's Detailed Cash Bids For Corn, Soybeans, And Wheat In Nebraska\n\nAt Frontier Cooperative, we understand that it can be difficult to keep tra]"
+  ],
+  "summary": null
 }
