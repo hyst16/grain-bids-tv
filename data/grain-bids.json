@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:20:01.304Z",
-  "sourceUpdated": "12/22/26 11:09 PM",
+  "generatedAt": "2026-12-23T05:31:07.995Z",
+  "sourceUpdated": "12/22/26 11:20 PM",
   "locations": [
     {
       "id": "adams",
@@ -15,7 +15,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -89,7 +89,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.38,
               "cash": 4.26
             },
@@ -99,7 +99,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.35,
               "cash": 4.29
             },
@@ -173,9 +173,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -183,9 +183,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -213,9 +213,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -270,7 +270,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "adm-columbus",
@@ -285,7 +285,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -359,7 +359,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.18,
               "cash": 4.46
             },
@@ -369,7 +369,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.15,
               "cash": 4.49
             },
@@ -392,7 +392,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "adm-fremont",
@@ -407,7 +407,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Soybeans",
@@ -461,9 +461,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": null,
-              "cash": 12.79
+              "cash": 12.78
             },
             {
               "crop": "Soybeans",
@@ -471,9 +471,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": null,
-              "cash": 12.79
+              "cash": 12.78
             },
             {
               "crop": "Soybeans",
@@ -501,9 +501,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.3,
-              "cash": 11.88
+              "cash": 11.87
             }
           ],
           "cash": 12.62,
@@ -514,7 +514,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "adm-lincoln",
@@ -529,7 +529,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Soybeans",
@@ -583,9 +583,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.15,
-              "cash": 12.64
+              "cash": 12.63
             },
             {
               "crop": "Soybeans",
@@ -593,9 +593,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.15,
-              "cash": 12.64
+              "cash": 12.63
             },
             {
               "crop": "Soybeans",
@@ -623,9 +623,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.3,
-              "cash": 11.88
+              "cash": 11.87
             }
           ],
           "cash": 12.62,
@@ -636,7 +636,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "agp-david-city",
@@ -651,7 +651,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Soybeans",
@@ -705,9 +705,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.25,
-              "cash": 12.54
+              "cash": 12.53
             },
             {
               "crop": "Soybeans",
@@ -715,9 +715,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.25,
-              "cash": 12.54
+              "cash": 12.53
             },
             {
               "crop": "Soybeans",
@@ -745,9 +745,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.45,
-              "cash": 11.73
+              "cash": 11.72
             }
           ],
           "cash": 12.44,
@@ -758,7 +758,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "avoca",
@@ -773,7 +773,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -847,7 +847,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.45,
               "cash": 4.19
             },
@@ -857,7 +857,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.42,
               "cash": 4.22
             },
@@ -931,9 +931,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.68,
-              "cash": 12.11
+              "cash": 12.1
             },
             {
               "crop": "Soybeans",
@@ -941,9 +941,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -971,9 +971,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.87,
-              "cash": 11.31
+              "cash": 11.3
             },
             {
               "crop": "Soybeans",
@@ -994,7 +994,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "belgrade",
@@ -1009,7 +1009,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -1083,7 +1083,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.37,
               "cash": 4.27
             },
@@ -1093,7 +1093,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.35,
               "cash": 4.29
             },
@@ -1167,9 +1167,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.65,
-              "cash": 12.14
+              "cash": 12.13
             },
             {
               "crop": "Soybeans",
@@ -1177,9 +1177,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.6,
-              "cash": 12.19
+              "cash": 12.18
             },
             {
               "crop": "Soybeans",
@@ -1207,9 +1207,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.84,
-              "cash": 11.34
+              "cash": 11.33
             },
             {
               "crop": "Soybeans",
@@ -1230,7 +1230,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "bellwood",
@@ -1245,7 +1245,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -1319,7 +1319,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.33,
               "cash": 4.31
             },
@@ -1329,7 +1329,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.3,
               "cash": 4.34
             },
@@ -1403,9 +1403,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -1413,9 +1413,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.56,
-              "cash": 12.23
+              "cash": 12.22
             },
             {
               "crop": "Soybeans",
@@ -1443,9 +1443,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.8,
-              "cash": 11.38
+              "cash": 11.37
             },
             {
               "crop": "Soybeans",
@@ -1466,7 +1466,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "bennet",
@@ -1481,7 +1481,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -1555,7 +1555,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.42,
               "cash": 4.22
             },
@@ -1565,7 +1565,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -1639,9 +1639,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -1649,9 +1649,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -1679,9 +1679,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -1702,7 +1702,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "brainard",
@@ -1717,7 +1717,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -1791,7 +1791,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.33,
               "cash": 4.31
             },
@@ -1801,7 +1801,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.3,
               "cash": 4.34
             },
@@ -1875,9 +1875,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.62,
-              "cash": 12.17
+              "cash": 12.16
             },
             {
               "crop": "Soybeans",
@@ -1885,9 +1885,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.57,
-              "cash": 12.22
+              "cash": 12.21
             },
             {
               "crop": "Soybeans",
@@ -1915,9 +1915,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.81,
-              "cash": 11.37
+              "cash": 11.36
             },
             {
               "crop": "Soybeans",
@@ -1938,7 +1938,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "bruno",
@@ -1953,7 +1953,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -2027,7 +2027,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.43,
               "cash": 4.21
             },
@@ -2037,7 +2037,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -2111,9 +2111,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -2121,9 +2121,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -2151,9 +2151,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -2174,7 +2174,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "bunge-cb",
@@ -2189,7 +2189,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Soybeans",
@@ -2243,9 +2243,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.1,
-              "cash": 12.69
+              "cash": 12.68
             },
             {
               "crop": "Soybeans",
@@ -2253,9 +2253,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.1,
-              "cash": 12.69
+              "cash": 12.68
             },
             {
               "crop": "Soybeans",
@@ -2283,9 +2283,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.45,
-              "cash": 11.73
+              "cash": 11.72
             }
           ],
           "cash": 12.42,
@@ -2296,7 +2296,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "burr",
@@ -2311,7 +2311,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -2385,7 +2385,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.43,
               "cash": 4.21
             },
@@ -2395,7 +2395,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -2469,9 +2469,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.68,
-              "cash": 12.11
+              "cash": 12.1
             },
             {
               "crop": "Soybeans",
@@ -2479,9 +2479,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -2509,9 +2509,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.87,
-              "cash": 11.31
+              "cash": 11.3
             },
             {
               "crop": "Soybeans",
@@ -2532,7 +2532,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "cargill-blair",
@@ -2547,7 +2547,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -2621,7 +2621,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.17,
               "cash": 4.47
             },
@@ -2631,7 +2631,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.14,
               "cash": 4.5
             },
@@ -2654,7 +2654,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "cedar-bluffs",
@@ -2669,7 +2669,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -2743,7 +2743,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.35,
               "cash": 4.29
             },
@@ -2753,7 +2753,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.32,
               "cash": 4.32
             },
@@ -2827,9 +2827,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.62,
-              "cash": 12.17
+              "cash": 12.16
             },
             {
               "crop": "Soybeans",
@@ -2837,9 +2837,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.57,
-              "cash": 12.22
+              "cash": 12.21
             },
             {
               "crop": "Soybeans",
@@ -2867,9 +2867,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.81,
-              "cash": 11.37
+              "cash": 11.36
             },
             {
               "crop": "Soybeans",
@@ -2890,7 +2890,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "ceresco",
@@ -2905,7 +2905,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -2979,7 +2979,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -2989,7 +2989,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -3063,9 +3063,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.62,
-              "cash": 12.17
+              "cash": 12.16
             },
             {
               "crop": "Soybeans",
@@ -3073,9 +3073,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.57,
-              "cash": 12.22
+              "cash": 12.21
             },
             {
               "crop": "Soybeans",
@@ -3103,9 +3103,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.81,
-              "cash": 11.37
+              "cash": 11.36
             },
             {
               "crop": "Soybeans",
@@ -3126,7 +3126,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "columbus",
@@ -3141,7 +3141,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -3215,7 +3215,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.27,
               "cash": 4.37
             },
@@ -3225,7 +3225,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.24,
               "cash": 4.4
             },
@@ -3299,9 +3299,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.62,
-              "cash": 12.17
+              "cash": 12.16
             },
             {
               "crop": "Soybeans",
@@ -3309,9 +3309,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.57,
-              "cash": 12.22
+              "cash": 12.21
             },
             {
               "crop": "Soybeans",
@@ -3339,9 +3339,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -3362,7 +3362,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "cook",
@@ -3377,7 +3377,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -3451,7 +3451,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.44,
               "cash": 4.2
             },
@@ -3461,7 +3461,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -3535,9 +3535,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.68,
-              "cash": 12.11
+              "cash": 12.1
             },
             {
               "crop": "Soybeans",
@@ -3545,9 +3545,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -3575,9 +3575,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.87,
-              "cash": 11.31
+              "cash": 11.3
             },
             {
               "crop": "Soybeans",
@@ -3598,7 +3598,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "duncan",
@@ -3613,7 +3613,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -3687,7 +3687,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -3697,7 +3697,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.38,
               "cash": 4.26
             },
@@ -3771,9 +3771,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.68,
-              "cash": 12.11
+              "cash": 12.1
             },
             {
               "crop": "Soybeans",
@@ -3781,9 +3781,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -3811,9 +3811,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.87,
-              "cash": 11.31
+              "cash": 11.3
             },
             {
               "crop": "Soybeans",
@@ -3834,7 +3834,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "dwight",
@@ -3849,7 +3849,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -3923,7 +3923,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -3933,7 +3933,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.38,
               "cash": 4.26
             },
@@ -4007,9 +4007,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -4017,9 +4017,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -4047,9 +4047,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -4070,7 +4070,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "e-energy-adams",
@@ -4085,7 +4085,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -4159,7 +4159,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.17,
               "cash": 4.47
             },
@@ -4169,7 +4169,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.17,
               "cash": 4.47
             },
@@ -4192,7 +4192,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "eagle",
@@ -4207,7 +4207,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -4281,7 +4281,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.45,
               "cash": 4.19
             },
@@ -4291,7 +4291,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.42,
               "cash": 4.22
             },
@@ -4365,9 +4365,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -4375,9 +4375,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -4405,9 +4405,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -4428,7 +4428,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "elk-creek",
@@ -4443,7 +4443,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -4517,7 +4517,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -4527,7 +4527,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.37,
               "cash": 4.27
             },
@@ -4601,9 +4601,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.7,
-              "cash": 12.09
+              "cash": 12.08
             },
             {
               "crop": "Soybeans",
@@ -4611,9 +4611,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.65,
-              "cash": 12.14
+              "cash": 12.13
             },
             {
               "crop": "Soybeans",
@@ -4641,9 +4641,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.89,
-              "cash": 11.29
+              "cash": 11.28
             },
             {
               "crop": "Soybeans",
@@ -4698,7 +4698,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "elmwood",
@@ -4713,7 +4713,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -4787,7 +4787,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.44,
               "cash": 4.2
             },
@@ -4797,7 +4797,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -4871,9 +4871,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -4881,9 +4881,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -4911,9 +4911,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -4934,7 +4934,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "garrison",
@@ -4949,7 +4949,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -5023,7 +5023,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.35,
               "cash": 4.29
             },
@@ -5033,7 +5033,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.32,
               "cash": 4.32
             },
@@ -5107,9 +5107,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -5117,9 +5117,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -5147,9 +5147,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -5170,7 +5170,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "green-plains-cc",
@@ -5185,7 +5185,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -5229,7 +5229,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.2,
               "cash": 4.44
             },
@@ -5252,7 +5252,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "greenwood",
@@ -5267,7 +5267,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -5341,7 +5341,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -5351,7 +5351,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.37,
               "cash": 4.27
             },
@@ -5425,9 +5425,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -5435,9 +5435,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.56,
-              "cash": 12.23
+              "cash": 12.22
             },
             {
               "crop": "Soybeans",
@@ -5465,9 +5465,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.8,
-              "cash": 11.38
+              "cash": 11.37
             },
             {
               "crop": "Soybeans",
@@ -5488,7 +5488,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "lincoln",
@@ -5503,7 +5503,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -5577,7 +5577,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.31,
               "cash": 4.33
             },
@@ -5587,7 +5587,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.28,
               "cash": 4.36
             },
@@ -5661,9 +5661,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.53,
-              "cash": 12.26
+              "cash": 12.25
             },
             {
               "crop": "Soybeans",
@@ -5671,9 +5671,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.48,
-              "cash": 12.31
+              "cash": 12.3
             },
             {
               "crop": "Soybeans",
@@ -5701,9 +5701,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.72,
-              "cash": 11.46
+              "cash": 11.45
             },
             {
               "crop": "Soybeans",
@@ -5724,7 +5724,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "manley",
@@ -5739,7 +5739,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -5813,7 +5813,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.44,
               "cash": 4.2
             },
@@ -5823,7 +5823,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -5897,9 +5897,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -5907,9 +5907,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -5937,9 +5937,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -5960,7 +5960,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "mead",
@@ -5975,7 +5975,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -6049,7 +6049,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.32,
               "cash": 4.32
             },
@@ -6059,7 +6059,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.29,
               "cash": 4.35
             },
@@ -6133,9 +6133,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.59,
-              "cash": 12.2
+              "cash": 12.19
             },
             {
               "crop": "Soybeans",
@@ -6143,9 +6143,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.54,
-              "cash": 12.25
+              "cash": 12.24
             },
             {
               "crop": "Soybeans",
@@ -6173,9 +6173,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.78,
-              "cash": 11.4
+              "cash": 11.39
             },
             {
               "crop": "Soybeans",
@@ -6196,7 +6196,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "murdock",
@@ -6211,7 +6211,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -6285,7 +6285,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.44,
               "cash": 4.2
             },
@@ -6295,7 +6295,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -6369,9 +6369,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -6379,9 +6379,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -6409,9 +6409,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -6466,7 +6466,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "mynard",
@@ -6481,7 +6481,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -6555,7 +6555,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -6565,7 +6565,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -6639,9 +6639,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.64,
-              "cash": 12.15
+              "cash": 12.14
             },
             {
               "crop": "Soybeans",
@@ -6649,9 +6649,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.59,
-              "cash": 12.2
+              "cash": 12.19
             },
             {
               "crop": "Soybeans",
@@ -6679,9 +6679,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.83,
-              "cash": 11.35
+              "cash": 11.34
             },
             {
               "crop": "Soybeans",
@@ -6702,7 +6702,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "nebraska-city",
@@ -6717,7 +6717,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -6791,7 +6791,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.41,
               "cash": 4.23
             },
@@ -6801,7 +6801,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.38,
               "cash": 4.26
             },
@@ -6875,9 +6875,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -6885,9 +6885,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -6915,9 +6915,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -6938,7 +6938,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "norfolk-crush",
@@ -6953,7 +6953,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Soybeans",
@@ -7007,9 +7007,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.17,
-              "cash": 12.62
+              "cash": 12.61
             },
             {
               "crop": "Soybeans",
@@ -7017,9 +7017,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.12,
-              "cash": 12.67
+              "cash": 12.66
             },
             {
               "crop": "Soybeans",
@@ -7047,9 +7047,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.55,
-              "cash": 11.63
+              "cash": 11.62
             }
           ],
           "cash": 12.5,
@@ -7060,7 +7060,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "north-bend",
@@ -7075,7 +7075,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -7149,7 +7149,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.3,
               "cash": 4.34
             },
@@ -7159,7 +7159,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.27,
               "cash": 4.37
             },
@@ -7182,7 +7182,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "osceola",
@@ -7197,7 +7197,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -7271,7 +7271,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.34,
               "cash": 4.3
             },
@@ -7281,7 +7281,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.31,
               "cash": 4.33
             },
@@ -7355,9 +7355,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -7365,9 +7365,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -7395,9 +7395,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -7418,7 +7418,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "otoe",
@@ -7433,7 +7433,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -7507,7 +7507,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.5,
               "cash": 4.14
             },
@@ -7517,7 +7517,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.47,
               "cash": 4.17
             },
@@ -7591,9 +7591,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -7601,9 +7601,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -7631,9 +7631,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -7654,7 +7654,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "palmyra",
@@ -7669,7 +7669,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -7743,7 +7743,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.43,
               "cash": 4.21
             },
@@ -7753,7 +7753,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -7827,9 +7827,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -7837,9 +7837,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -7867,9 +7867,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -7890,7 +7890,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "prague",
@@ -7905,7 +7905,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -7979,7 +7979,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.38,
               "cash": 4.26
             },
@@ -7989,7 +7989,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.35,
               "cash": 4.29
             },
@@ -8063,9 +8063,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -8073,9 +8073,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -8103,9 +8103,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.82,
-              "cash": 11.36
+              "cash": 11.35
             },
             {
               "crop": "Soybeans",
@@ -8126,7 +8126,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "schuyler",
@@ -8141,7 +8141,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -8215,7 +8215,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.32,
               "cash": 4.32
             },
@@ -8225,7 +8225,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.29,
               "cash": 4.35
             },
@@ -8299,9 +8299,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.56,
-              "cash": 12.23
+              "cash": 12.22
             },
             {
               "crop": "Soybeans",
@@ -8309,9 +8309,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.51,
-              "cash": 12.28
+              "cash": 12.27
             },
             {
               "crop": "Soybeans",
@@ -8339,9 +8339,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.77,
-              "cash": 11.41
+              "cash": 11.4
             },
             {
               "crop": "Soybeans",
@@ -8396,7 +8396,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "silver-creek",
@@ -8411,7 +8411,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -8485,7 +8485,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.28,
               "cash": 4.36
             },
@@ -8495,7 +8495,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.25,
               "cash": 4.39
             },
@@ -8569,9 +8569,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.64,
-              "cash": 12.15
+              "cash": 12.14
             },
             {
               "crop": "Soybeans",
@@ -8579,9 +8579,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.59,
-              "cash": 12.2
+              "cash": 12.19
             },
             {
               "crop": "Soybeans",
@@ -8609,9 +8609,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.83,
-              "cash": 11.35
+              "cash": 11.34
             },
             {
               "crop": "Soybeans",
@@ -8632,7 +8632,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "sire-cb",
@@ -8647,7 +8647,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -8721,7 +8721,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.16,
               "cash": 4.48
             },
@@ -8731,7 +8731,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.16,
               "cash": 4.48
             },
@@ -8754,7 +8754,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "st-mary",
@@ -8769,7 +8769,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -8843,7 +8843,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.42,
               "cash": 4.22
             },
@@ -8853,7 +8853,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -8927,9 +8927,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -8937,9 +8937,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -8967,9 +8967,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -8990,7 +8990,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "syracuse",
@@ -9005,7 +9005,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -9079,7 +9079,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -9089,7 +9089,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.33,
               "cash": 4.31
             },
@@ -9112,7 +9112,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "tarnov",
@@ -9127,7 +9127,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -9201,7 +9201,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.32,
               "cash": 4.32
             },
@@ -9211,7 +9211,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.3,
               "cash": 4.34
             },
@@ -9285,9 +9285,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -9295,9 +9295,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -9325,9 +9325,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -9348,7 +9348,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "tecumsech",
@@ -9363,7 +9363,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -9437,7 +9437,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.46,
               "cash": 4.18
             },
@@ -9447,7 +9447,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.43,
               "cash": 4.21
             },
@@ -9521,9 +9521,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.68,
-              "cash": 12.11
+              "cash": 12.1
             },
             {
               "crop": "Soybeans",
@@ -9531,9 +9531,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.63,
-              "cash": 12.16
+              "cash": 12.15
             },
             {
               "crop": "Soybeans",
@@ -9561,9 +9561,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.87,
-              "cash": 11.31
+              "cash": 11.3
             },
             {
               "crop": "Soybeans",
@@ -9618,7 +9618,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "tecumseh-north",
@@ -9633,7 +9633,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -9707,7 +9707,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -9717,7 +9717,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -9740,7 +9740,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "wahoo",
@@ -9755,7 +9755,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -9829,7 +9829,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -9839,7 +9839,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -9913,9 +9913,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.64,
-              "cash": 12.15
+              "cash": 12.14
             },
             {
               "crop": "Soybeans",
@@ -9923,9 +9923,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.59,
-              "cash": 12.2
+              "cash": 12.19
             },
             {
               "crop": "Soybeans",
@@ -9953,9 +9953,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.83,
-              "cash": 11.35
+              "cash": 11.34
             },
             {
               "crop": "Soybeans",
@@ -9976,7 +9976,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "walton",
@@ -9991,7 +9991,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -10065,7 +10065,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.44,
               "cash": 4.2
             },
@@ -10075,7 +10075,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.42,
               "cash": 4.22
             },
@@ -10149,9 +10149,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.66,
-              "cash": 12.13
+              "cash": 12.12
             },
             {
               "crop": "Soybeans",
@@ -10159,9 +10159,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.61,
-              "cash": 12.18
+              "cash": 12.17
             },
             {
               "crop": "Soybeans",
@@ -10189,9 +10189,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.85,
-              "cash": 11.33
+              "cash": 11.32
             },
             {
               "crop": "Soybeans",
@@ -10212,7 +10212,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "waverly",
@@ -10227,7 +10227,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -10301,7 +10301,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.39,
               "cash": 4.25
             },
@@ -10311,7 +10311,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.36,
               "cash": 4.28
             },
@@ -10385,9 +10385,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.58,
-              "cash": 12.21
+              "cash": 12.2
             },
             {
               "crop": "Soybeans",
@@ -10395,9 +10395,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.53,
-              "cash": 12.26
+              "cash": 12.25
             },
             {
               "crop": "Soybeans",
@@ -10425,9 +10425,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.77,
-              "cash": 11.41
+              "cash": 11.4
             },
             {
               "crop": "Soybeans",
@@ -10448,7 +10448,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "weston",
@@ -10463,7 +10463,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -10537,7 +10537,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.4,
               "cash": 4.24
             },
@@ -10547,7 +10547,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.37,
               "cash": 4.27
             },
@@ -10621,9 +10621,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.65,
-              "cash": 12.14
+              "cash": 12.13
             },
             {
               "crop": "Soybeans",
@@ -10631,9 +10631,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.6,
-              "cash": 12.19
+              "cash": 12.18
             },
             {
               "crop": "Soybeans",
@@ -10661,9 +10661,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.84,
-              "cash": 11.34
+              "cash": 11.33
             },
             {
               "crop": "Soybeans",
@@ -10684,7 +10684,7 @@
           "deliveryEnd": "2026-12-31"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     },
     {
       "id": "yanka-david-city",
@@ -10700,7 +10700,7 @@
         "Data provided by StoneX. All prices delayed 10 minutes.",
         "Market data: CME Group"
       ],
-      "sourceUpdated": "12/22/26 11:09 PM",
+      "sourceUpdated": "12/22/26 11:20 PM",
       "crops": [
         {
           "name": "Corn",
@@ -10774,7 +10774,7 @@
               "deliveryEnd": "2027-06-30",
               "delivery": "06/01/27-06/30/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.34,
               "cash": 4.3
             },
@@ -10784,7 +10784,7 @@
               "deliveryEnd": "2027-07-31",
               "delivery": "07/01/27-07/31/27",
               "basisMonth": "Jul 27",
-              "futuresChange": 0.0025,
+              "futuresChange": 0,
               "basis": -0.31,
               "cash": 4.33
             },
@@ -10859,9 +10859,9 @@
               "deliveryEnd": "2027-04-30",
               "delivery": "04/01/27-04/30/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.62,
-              "cash": 12.17
+              "cash": 12.16
             },
             {
               "crop": "Soybeans",
@@ -10869,9 +10869,9 @@
               "deliveryEnd": "2027-05-31",
               "delivery": "05/01/27-05/31/27",
               "basisMonth": "May 27",
-              "futuresChange": 0.055,
+              "futuresChange": 0.0525,
               "basis": -0.57,
-              "cash": 12.22
+              "cash": 12.21
             },
             {
               "crop": "Soybeans",
@@ -10899,9 +10899,9 @@
               "deliveryEnd": "2027-10-31",
               "delivery": "10/01/27-10/31/27",
               "basisMonth": "Nov 27",
-              "futuresChange": 0.0275,
+              "futuresChange": 0.025,
               "basis": -0.81,
-              "cash": 11.37
+              "cash": 11.36
             },
             {
               "crop": "Soybeans",
@@ -10923,7 +10923,7 @@
           "location": "David City - Elevator"
         }
       ],
-      "lastSuccessAt": "2026-12-23T05:20:01.304Z"
+      "lastSuccessAt": "2026-12-23T05:31:07.995Z"
     }
   ]
 }
