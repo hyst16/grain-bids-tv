@@ -1,6 +1,8 @@
 {
-  "checkedAt": "2026-12-27T08:00:01.413Z",
-  "ok": true,
-  "problems": [],
-  "summary": "53 widget locations, 52 pages. Widget updated 12/23/26 06:06 PM."
+  "checkedAt": "2026-12-27T08:10:01.033Z",
+  "ok": false,
+  "problems": [
+    "Could not read Frontier's cash bids widget: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.frontiercooperative.com/grain/cash-bids\", waiting until \"domcontentloaded\"\n"
+  ],
+  "summary": null
 }
